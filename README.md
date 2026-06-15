@@ -2,16 +2,16 @@
 
 ## 电路原理图
 
-![](E:\作品集\课设电路部分\images\图片2.png)
+![](images/图片2.png)
 
 ## 电路仿真图
 
-![](E:\作品集\课设电路部分\images\图片1.png)
+![](images/图片1.png)
 
 ## 电路PCB设计图
 
-![](E:\作品集\课设电路部分\images\图片4.png)
+![](images/图片4.png)
 
 ## 电路实拍图
 
-![](E:\作品集\课设电路部分\images\图片3.jpg)
+![](images/图片3.jpg)
